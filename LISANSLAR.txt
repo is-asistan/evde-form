@@ -1,3 +1,6 @@
+Evde Form © 2026 Gökhan KOÇ. Tüm hakları saklıdır.
+Aşağıdaki bileşenler kendi sahiplerine ve lisanslarına aittir.
+
 Açık kaynak bileşenler
 
 İnsan modeli: MakeHuman (CC0)
