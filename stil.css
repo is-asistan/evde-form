@@ -47,3 +47,7 @@ button:focus-visible{outline:3px solid var(--acc2);outline-offset:2px}
 
 #app,.play,nav,.btn,.stg{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
 button{touch-action:manipulation}
+
+.kpi img{width:52px;height:52px;border-radius:12px;background:#dfe4ed;object-fit:cover}.kpi .row+.row{margin-top:10px}
+.stp{flex:1;min-width:0;display:flex;align-items:center;justify-content:space-between;background:var(--soft);border-radius:14px;padding:4px}.stp button{flex:none;width:44px;height:44px;border-radius:11px;background:var(--sf);text-align:center;font-size:22px;font-weight:700}.stp button[disabled]{opacity:.35}.stp span{text-align:center;line-height:1.1}.stp b{display:block;font-size:20px;font-variant-numeric:tabular-nums}.stp small{font-size:12px;color:var(--mut)}
+.nt{margin:8px 0 0;padding:9px 12px;border-radius:12px;background:var(--warn);color:var(--warnk);font-size:14px}.nt.no{background:var(--tint);color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--acc)}.mv.sel{box-shadow:0 0 0 3px var(--acc2)}
