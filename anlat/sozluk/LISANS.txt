@@ -1,0 +1,1 @@
+anlamlar.json, Vikisözlük (https://tr.wiktionary.org) katkıcılarının tanımlarından, kaikki.org wiktextract dökümü üzerinden süzülüp kısaltılarak üretilmiştir. Lisans: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.tr).
